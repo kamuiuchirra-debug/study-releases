@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "notes": "Parte inteligente com Gemini (chave gratuita) e Pollinations como reserva sem chave; sistema de atualização ligado.",
+  "pub_date": "2026-12-27T17:59:34Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1l1N0U4WmZqZ3ZmUW5ja0hVRXp5NWkrMjhzZEVYRVlkUy9IS3YybTJzZ0NSYXNPRU9xNHNHMXo5YTRaVCswcU0wOHBzcHNzYWFTd0dmQ09QbG42aEgrMGViMnBMa3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk0MzY3CWZpbGU6U3R1ZHlfMS4wLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xCjluMU5pZDV0OU9qQlcvYUp5NG1sU3ZRc1UxY2ZKRVNBQTBQeFNZRmp4ckozR3ZqbWNHVlBuZ0dqbS9sMkJCN3UwaEwwc2o5YWRCNC9kNFBsOW00a0JRPT0K",
+      "url": "https://github.com/kamuiuchirra-debug/study-releases/releases/download/v1.0.1/Study_1.0.1_x64-setup.exe"
+    }
+  }
+}
